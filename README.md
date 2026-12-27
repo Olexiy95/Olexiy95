@@ -29,7 +29,7 @@ Software Engineer and Full Stack Developer based in **Melbourne, Australia**.
 
 I build web applications, APIs and backend systems, primarily working with **Python, TypeScript, JavaScript, SQL and Java**. My experience spans frontend development, backend architecture, API integration, databases, cloud infrastructure and industrial data systems.
 
-Before software engineering, I studied **biomedical science and pharmacology**, including research in a venom laboratory. That background still heavily influences how I approach engineering: experimentation, breaking complicated systems into smaller problems, and figuring out how things work under the hood.
+Before software engineering, I studied **science majoring in physiology and pharmacology**, including research in a venom laboratory. That background still heavily influences how I approach engineering: experimentation, breaking complicated systems into smaller problems, and figuring out how things work under the hood.
 
 ## `$ cat stack.txt`
 
